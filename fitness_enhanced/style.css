@@ -1,0 +1,146 @@
+/*
+ * style.css — Fitness Pro global styles
+ * Theme: dark background + orange accent (#ff7a00)
+ * NOTE: Most pages use inline styles. This file is a shared fallback/base.
+ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #121212;
+    color: white;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 230px;
+    height: 100vh;
+    background: linear-gradient(180deg, #000000, #1c1c1c);
+    padding: 25px;
+    position: fixed;
+    border-radius: 0 20px 20px 0;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #ff7a00;
+    margin-bottom: 40px;
+}
+
+.sidebar a {
+    display: block;
+    color: #cbd5e1;
+    text-decoration: none;
+    margin: 12px 0;
+    padding: 11px 14px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.sidebar a:hover {
+    background: #ff7a00;
+    color: white;
+}
+
+/* MAIN CONTENT */
+.main {
+    margin-left: 250px;
+    width: calc(100% - 250px);
+    padding: 30px;
+}
+
+/* CARDS */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 14px;
+    transition: 0.3s;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.7);
+}
+
+.card h3 {
+    color: #ff7a00;
+    margin-bottom: 10px;
+}
+
+/* BUTTON */
+.btn {
+    background: linear-gradient(135deg, #ff7a00, #ff5500);
+    padding: 10px 22px;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: linear-gradient(135deg, #ff5500, #ff2e00);
+}
+
+/* TABLES */
+table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+    background: #1e1e1e;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+table th, table td {
+    padding: 13px;
+    border-bottom: 1px solid #2a2a2a;
+    text-align: center;
+}
+
+table th {
+    background: #ff7a00;
+    color: white;
+}
+
+/* INPUTS */
+input, select {
+    width: 100%;
+    padding: 11px 14px;
+    margin: 10px 0;
+    border: 1px solid #333;
+    border-radius: 10px;
+    background: #2a2a2a;
+    color: white;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus, select:focus {
+    border-color: #ff7a00;
+    background: #333;
+}
+
+/* FORM CARD */
+.form {
+    background: #1e1e1e;
+    padding: 30px;
+    border-radius: 14px;
+    max-width: 420px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+}
